@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dynamic Quiz App</title>
+  <link rel="stylesheet" href="Lab6.css" />
+</head>
+<body>
+  <div class="quiz-container">
+    <header>
+      <h1>Web Dev Quiz</h1>
+      <p>Test your knowledge before the timer runs out!</p>
+    </header>
+
+    <main id="quiz-section">
+      <div class="quiz-meta">
+        <span id="question-counter">Question 1</span>
+        <span id="timer">Time left: 15s</span>
+      </div>
+
+      <h2 id="question-text">Question text goes here</h2>
+
+      <div id="options-container" class="options"></div>
+
+      <div id="feedback" class="feedback"></div>
+
+      <div class="controls">
+        <button id="submit-btn" type="button">Submit Answer</button>
+        <button id="next-btn" type="button" class="hidden">Next Question</button>
+      </div>
+    </main>
+
+    <footer id="score-footer" class="hidden">
+      <p id="score-text"></p>
+      <button id="restart-btn" type="button">Restart Quiz</button>
+    </footer>
+  </div>
+
+  <script src="Lab6.js"></script>
+</body>
+</html>
