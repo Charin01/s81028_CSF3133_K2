@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Isolated Turtle Studio</title>
+  <link rel="stylesheet" href="Lab7.css" />
+</head>
+<body>
+
+  <nav class="sidenav" aria-label="Main Navigation">
+    <div class="brand">I.T.S</div>
+    <a href="#hero">Home</a>
+    <a href="#slideshow">Showcase</a>
+    <a href="#progress">Dev Progress</a>
+    <a href="#team">Profile</a>
+    <a href="#faq">FAQ</a>
+    <a href="#signup">Join Us</a>
+  </nav>
+
+  <main class="main-content">
+
+    <header id="hero" class="hero-section">
+      <img src="gamesetup.jpg" alt="Gaming setup" class="bg-img"/>
+      <div class="overlay-box">
+        <h1>ISOLATED TURTLE STUDIO</h1>
+        <p>Slow-crafted indie games with sharp action and bold worlds.</p>
+      </div>
+    </header>
+
+    <section id="slideshow" class="section-box">
+      <h2>Game Showcase</h2>
+      <div class="slideshow-container">
+        <div class="slide fade">
+          <img src="retrogame.jpg" alt="Arcade and retro"/>
+          <div class="caption">Shellshock Arena — Out Now</div>
+        </div>
+        <div class="slide fade">
+          <img src="controller.jpg" alt="Controller"
+          />
+          <div class="caption">Deep Reef Runner — Early Access</div>
+        </div>
+        <div class="slide fade">
+          <img src="esport.jpg" alt="Esports and competition"/>
+          <div class="caption">Crimson Tide Tactics — In Development</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="progress" class="section-box">
+      <h2>Current Project Progress</h2>
+      <p><strong>Crimson Tide Tactics</strong> — Alpha Build Completion</p>
+      <div class="progress-track">
+        <div id="progress-bar" class="progress-fill" data-target="75">0%</div>
+      </div>
+    </section>
+
+    <section id="team" class="section-box">
+      <h2>Lead Developer</h2>
+      <div class="profile-card">
+        <img
+          src="gamedev.jpg" alt="Charin profile photo" class="profile-img"/>
+        <h3>Charin Chrisda</h3>
+        <p class="role">Founder &amp; Game Designer</p>
+        <p class="bio">
+          Building tight combat mechanics and atmospheric worlds from a quiet shell-shaped desk.
+        </p>
+        <div class="social-links">
+          <a href="#team">YouTube</a>
+          <a href="#team">Discord</a>
+          <a href="#team">Itch.io</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section-box">
+      <h2>Studio FAQ</h2>
+      <button type="button" class="collapsible-btn">
+        Will Isolated Turtle Studio games support controllers?
+      </button>
+      <div class="collapsible-content">
+        <p>
+          Yes! All our PC and indie releases include full controller support alongside keyboard and mouse.
+        </p>
+      </div>
+
+      <button type="button" class="collapsible-btn">
+        How can I join playtests for upcoming builds?
+      </button>
+      <div class="collapsible-content">
+        <p>
+          Sign up using the form below and we will email you playtest keys before public launches.
+        </p>
+      </div>
+    </section>
+
+    <section id="signup" class="form-hero">
+      <img
+        src="mediaval.jpg" alt="Dark fantasy mediaval" class="bg-img"/>
+      <form class="overlay-form" onsubmit="handleSignup(event)">
+        <h2>Playtester Sign-Up</h2>
+        <p>Get early access and studio updates.</p>
+
+        <label for="username">Gamer Tag</label>
+        <input type="text" id="username" name="username" placeholder="TurtleFan" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+        <button type="submit" class="submit-btn">Sign Up</button>
+        <p id="form-message" class="form-msg"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <script src="Lab7.js"></script>
+</body>
+</html>
