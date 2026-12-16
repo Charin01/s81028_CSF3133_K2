@@ -1,0 +1,74 @@
+:root {
+  --ft-primary: #0f172a;
+  --ft-accent: #0284c7;
+  --ft-accent-hover: #0369a1;
+  --ft-surface: #f8fafc;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1e293b;
+  background-color: #ffffff;
+}
+
+.navbar {
+  background-color: var(--ft-primary);
+}
+
+.brand-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background-color: var(--ft-accent);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, var(--ft-primary) 0%, #1e293b 65%, #0c4a6e 100%);
+  color: #ffffff;
+  padding: 5.5rem 0;
+}
+
+.page-header {
+  background: linear-gradient(135deg, var(--ft-primary) 0%, #1e293b 100%);
+  color: #ffffff;
+  padding: 3.5rem 0;
+}
+
+.btn-futuretech {
+  background-color: var(--ft-accent);
+  border-color: var(--ft-accent);
+  color: #ffffff;
+}
+
+.btn-futuretech:hover {
+  background-color: var(--ft-accent-hover);
+  border-color: var(--ft-accent-hover);
+  color: #ffffff;
+}
+
+.section-padding {
+  padding: 4.5rem 0;
+}
+
+.bg-soft {
+  background-color: var(--ft-surface);
+}
+
+.service-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(15, 23, 42, 0.08);
+}
+
+footer {
+  background-color: var(--ft-primary);
+  color: #cbd5e1;
+}
