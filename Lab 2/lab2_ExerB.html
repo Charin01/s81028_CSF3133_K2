@@ -1,0 +1,117 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Course Feedback</title>
+</head>
+<body>
+    <header>
+        <h1>CSF3133 Course Feedback</h1>
+    </header>
+
+    <!-- Navigation including comments section and second page -->
+    <nav>
+        <a href="#results">Results</a> |
+        <a href="#form">Feedback Form</a> |
+        <a href="#comments">Student Comments</a> |
+        <a href="comments.html">Comments Page</a>
+    </nav>
+
+    <!-- Extended feedback summary table -->
+    <section id="results">
+        <h2>Feedback Summary</h2>
+        <table>
+            <tr>
+                <th>Week</th>
+                <th>Topic</th>
+                <th>Rating</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Introduction to HTML</td>
+                <td>4.5</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Tables and Forms</td>
+                <td>4.2</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Semantic HTML</td>
+                <td>4.0</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td rowspan="2">Mini Project</td>
+                <td>4.6</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>4.7</td>
+            </tr>
+            <tr>
+                <td colspan="2">Average Rating</td>
+                <td>4.4</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Extended feedback form -->
+    <section id="form">
+        <h2>Give Your Feedback</h2>
+        <form action="submit_feedback.php" method="post">
+            <label for="fullname">Name:</label>
+            <input type="text" id="fullname" name="name"><br><br>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email"><br><br>
+
+            Overall rating:<br>
+            <input type="radio" id="good" name="rating" value="good">
+            <label for="good">Good</label>
+            <input type="radio" id="average" name="rating" value="average">
+            <label for="average">Average</label>
+            <input type="radio" id="poor" name="rating" value="poor">
+            <label for="poor">Poor</label><br><br>
+
+            <input type="checkbox" id="lab" name="lab" value="yes">
+            <label for="lab">I attended all labs</label><br><br>
+
+            Topics I want more practice on:<br>
+            <input type="checkbox" id="t_tables" name="topics" value="tables">
+            <label for="t_tables">Tables</label>
+            <input type="checkbox" id="t_forms" name="topics" value="forms">
+            <label for="t_forms">Forms</label>
+            <input type="checkbox" id="t_semantic" name="topics" value="semantic">
+            <label for="t_semantic">Semantic HTML</label><br><br>
+
+            <label for="section">Section/Group:</label>
+            <select id="section" name="section">
+                <option value="g1">Group 1</option>
+                <option value="g2">Group 2</option>
+                <option value="g3">Group 3</option>
+            </select><br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+    <!-- Student comments section -->
+    <section id="comments">
+        <h2>Student Comments</h2>
+        <article>
+            <h3>Ali</h3>
+            <p>The lab exercises helped me understand forms.</p>
+        </article>
+        <article>
+            <h3>Mei</h3>
+            <p>More examples on table spanning would be helpful.</p>
+        </article>
+    </section>
+
+    <footer>
+        <p>Copyright &copy; 2026 CSF3133</p>
+    </footer>
+</body>
+</html>

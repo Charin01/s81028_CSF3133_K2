@@ -1,0 +1,130 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Faculty Programming Workshop</title>
+</head>
+<body>
+
+    <!-- Header section with event name and tagline -->
+    <header>
+        <h1>Faculty Programming Workshop</h1>
+        <p>Learn, code, and build together.</p>
+    </header>
+
+    <!-- Navigation links to sections on the page -->
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#schedule">Schedule</a> |
+        <a href="#register">Register</a>
+    </nav>
+
+    <!-- About section with two articles -->
+    <section id="about">
+        <h2>About the Event</h2>
+        <article>
+            <h3>Morning Keynote</h3>
+            <p>Introduction to modern software development practices.</p>
+        </article>
+        <article>
+            <h3>Hands-On Coding Lab</h3>
+            <p>Build a simple web application with guidance from mentors.</p>
+        </article>
+    </section>
+
+    <!-- Schedule section with table using colspan and rowspan -->
+    <section id="schedule">
+        <h2>Event Schedule</h2>
+        <table>
+            <tr>
+                <th>Time</th>
+                <th>Activity</th>
+                <th>Venue</th>
+                <th>Person in Charge</th>
+            </tr>
+            <tr>
+                <td>09:00 - 10:00</td>
+                <td>Opening &amp; Keynote</td>
+                <td rowspan="2">Hall A</td>
+                <td>Dr. Lim</td>
+            </tr>
+            <tr>
+                <td>10:00 - 12:00</td>
+                <td>Python Basics Workshop</td>
+                <td>Ms. Tan</td>
+            </tr>
+            <tr>
+                <td>12:00 - 13:00</td>
+                <td colspan="3">Lunch Break</td>
+            </tr>
+            <tr>
+                <td>13:00 - 15:00</td>
+                <td>Web Development Lab</td>
+                <td>Lab 1</td>
+                <td>Mr. Kumar</td>
+            </tr>
+            <tr>
+                <td>15:00 - 16:30</td>
+                <td>Team Mini-Hackathon</td>
+                <td>Lab 2</td>
+                <td>Dr. Siti</td>
+            </tr>
+            <tr>
+                <td>16:30 - 17:00</td>
+                <td>Closing &amp; Prizes</td>
+                <td>Hall A</td>
+                <td>Organising Committee</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Registration form section -->
+    <section id="register">
+        <h2>Registration</h2>
+        <form action="register.html" method="post">
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname"><br><br>
+
+            <label for="matric">Matric Number:</label>
+            <input type="text" id="matric" name="matric"><br><br>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email"><br><br>
+
+            Year of Study:
+            <input type="radio" id="y1" name="year" value="1">
+            <label for="y1">Year 1</label>
+            <input type="radio" id="y2" name="year" value="2">
+            <label for="y2">Year 2</label>
+            <input type="radio" id="y3" name="year" value="3">
+            <label for="y3">Year 3</label>
+            <input type="radio" id="y4" name="year" value="4">
+            <label for="y4">Year 4</label><br><br>
+
+            Sessions to Join:<br>
+            <input type="checkbox" id="s1" name="sessions" value="keynote">
+            <label for="s1">Opening &amp; Keynote</label><br>
+            <input type="checkbox" id="s2" name="sessions" value="python">
+            <label for="s2">Python Basics Workshop</label><br>
+            <input type="checkbox" id="s3" name="sessions" value="web">
+            <label for="s3">Web Development Lab</label><br><br>
+
+            <label for="faculty">Programme / Faculty:</label>
+            <select id="faculty" name="faculty">
+                <option value="cs">Computer Science</option>
+                <option value="se">Software Engineering</option>
+                <option value="it">Information Technology</option>
+                <option value="ds">Data Science</option>
+            </select><br><br>
+
+            <input type="submit" value="Register">
+        </form>
+    </section>
+
+    <!-- Footer with organiser name and copyright -->
+    <footer>
+        <p>Faculty Computing Society &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
