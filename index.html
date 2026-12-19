@@ -1,0 +1,217 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSF3133 Web Based Interface Design</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 32px 16px;
+            background-color: #f4f9ff;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #0f2942;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        .header-box {
+            background-color: #ffffff;
+            border: 2px solid #7cc4fa;
+            border-radius: 8px;
+            padding: 22px 24px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(15, 41, 66, 0.06);
+        }
+
+            .header-box h1 {
+                margin: 0;
+                font-size: 24px;
+                letter-spacing: 0.6px;
+                color: #0b4f8a;
+            }
+
+        .student-info {
+            margin: 18px 0 24px 0;
+            padding: 12px 16px;
+            background-color: #e6f4ff;
+            border-left: 4px solid #3898ec;
+            border-radius: 4px;
+        }
+
+        .student-name {
+            font-size: 15px;
+            font-weight: 700;
+            color: #0f2942;
+            margin-bottom: 4px;
+        }
+
+        .student-id {
+            font-size: 14px;
+            color: #2b547e;
+        }
+
+        .labs-container {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .lab-card {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 24px;
+            background-color: #ffffff;
+            border: 2px solid #90cdf4;
+            border-radius: 8px;
+            padding: 20px 24px;
+            box-shadow: 0 2px 6px rgba(15, 41, 66, 0.05);
+        }
+
+        .lab-label {
+            flex: 0 0 180px;
+            height: 132px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #eaf6ff;
+            border: 1.5px solid #63b3ed;
+            border-radius: 6px;
+            font-size: 18px;
+            font-weight: 700;
+            color: #0b4f8a;
+        }
+
+        .lab-buttons {
+            flex: 1 1 280px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .btn {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 11px 16px;
+            border-radius: 6px;
+        }
+
+        .btn-primary {
+            background-color: #2b8cbe;
+            color: #ffffff;
+            border: 1px solid #1d6f99;
+        }
+
+            .btn-primary:hover {
+                background-color: #1f78a6;
+            }
+
+        .btn-secondary {
+            background-color: #d9f0ff;
+            color: #0b4f8a;
+            border: 1px solid #7cc4fa;
+        }
+
+            .btn-secondary:hover {
+                background-color: #c2e5ff;
+            }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header class="header-box">
+            <h1>CSF3133 WEB BASED INTERFACE DESIGN</h1>
+        </header>
+
+        <section class="student-info">
+            <div class="student-name">CHARIN CHRISDA A/L SUCHIN</div>
+            <div class="student-id">S81028</div>
+        </section>
+
+        <main class="labs-container">
+
+            <div class="lab-card">
+                <div class="lab-label">Lab 1</div>
+                <div class="lab-buttons">
+                    <a href="lab1/lab1_exercise.html" class="btn btn-primary">Lab Exercise</a>
+                    <a href="lab1/lab1_additional_a.html" class="btn btn-secondary">Additional Exercise A</a>
+                    <a href="lab1/lab1_additional_b.html" class="btn btn-secondary">Additional Exercise B</a>
+                </div>
+            </div>
+
+            <div class="lab-card">
+                <div class="lab-label">Lab 2</div>
+                <div class="lab-buttons">
+                    <a href="lab2/lab2_exercise.html" class="btn btn-primary">Lab Exercise</a>
+                    <a href="lab2/lab2_additional_a.html" class="btn btn-secondary">Additional Exercise A</a>
+                    <a href="lab2/lab2_additional_b.html" class="btn btn-secondary">Additional Exercise B</a>
+                </div>
+            </div>
+
+            <div class="lab-card">
+                <div class="lab-label">Lab 3</div>
+                <div class="lab-buttons">
+                    <a href="lab3/lab3_exercise.html" class="btn btn-primary">Lab Exercise</a>
+                    <a href="lab3/lab3_additional_a.html" class="btn btn-secondary">Additional Exercise A</a>
+                    <a href="lab3/lab3_additional_b.html" class="btn btn-secondary">Additional Exercise B</a>
+                </div>
+            </div>
+
+            <div class="lab-card">
+                <div class="lab-label">Lab 4</div>
+                <div class="lab-buttons">
+                    <a href="lab4/lab4_exercise.html" class="btn btn-primary">Lab Exercise</a>
+                    <a href="lab4/lab4_additional_a.html" class="btn btn-secondary">Additional Exercise A</a>
+                    <a href="lab4/lab4_additional_b.html" class="btn btn-secondary">Additional Exercise B</a>
+                </div>
+            </div>
+
+            <div class="lab-card">
+                <div class="lab-label">Lab 5</div>
+                <div class="lab-buttons">
+                    <a href="lab5/lab5_exercise.html" class="btn btn-primary">Lab Exercise</a>
+                    <a href="lab5/lab5_additional_a.html" class="btn btn-secondary">Additional Exercise A</a>
+                    <a href="lab5/lab5_additional_b.html" class="btn btn-secondary">Additional Exercise B</a>
+                </div>
+            </div>
+
+            <div class="lab-card">
+                <div class="lab-label">Lab 6</div>
+                <div class="lab-buttons">
+                    <a href="lab6/lab6_exercise.html" class="btn btn-primary">Lab Exercise</a>
+                    <a href="lab6/lab6_additional_a.html" class="btn btn-secondary">Additional Exercise A</a>
+                    <a href="lab6/lab6_additional_b.html" class="btn btn-secondary">Additional Exercise B</a>
+                </div>
+            </div>
+
+            <div class="lab-card">
+                <div class="lab-label">Lab 7</div>
+                <div class="lab-buttons">
+                    <a href="lab7/lab7_exercise.html" class="btn btn-primary">Lab Exercise</a>
+                    <a href="lab7/lab7_additional_a.html" class="btn btn-secondary">Additional Exercise A</a>
+                    <a href="lab7/lab7_additional_b.html" class="btn btn-secondary">Additional Exercise B</a>
+                </div>
+            </div>
+
+            <div class="lab-card">
+                <div class="lab-label">Lab 8</div>
+                <div class="lab-buttons">
+                    <a href="lab8/lab8_exercise.html" class="btn btn-primary">Lab Exercise</a>
+                    <a href="lab8/lab8_additional_a.html" class="btn btn-secondary">Additional Exercise A</a>
+                    <a href="lab8/lab8_additional_b.html" class="btn btn-secondary">Additional Exercise B</a>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>
